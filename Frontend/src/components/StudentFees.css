@@ -1,0 +1,116 @@
+.fees-wrapper {
+    display: flex;
+    justify-content: center;
+    padding: 40px 20px;
+    background-color: #f4f7fb;
+    min-height: 100vh;
+}
+
+.fees-container {
+    max-width: 800px;
+    width: 100%;
+    background: #ffffff;
+    border-radius: 12px;
+    padding: 30px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.07);
+}
+
+.fees-title {
+    font-size: 28px;
+    color: #2c3e50;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.student-info {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.student-info h3 {
+    margin: 0;
+    font-size: 22px;
+    color: #34495e;
+}
+
+.student-info p {
+    margin: 5px 0 0;
+    color: #888;
+}
+
+.fee-category-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.fee-card {
+    padding: 20px;
+    border-radius: 10px;
+    background: #ffffff;
+    /* neutral background */
+    text-align: center;
+    transition: 0.3s;
+    border: 1.5px solid #ddd;
+}
+
+.fee-card.paid,
+.fee-card.pending {
+    border-color: #ddd;
+    /* keep border consistent */
+    background-color: #ffffff;
+    /* override colored bg */
+}
+
+.status.paid {
+    color: #ffffff;
+    background-color: #28a745;
+    /* green button */
+}
+
+.status.pending {
+    color: #ffffff;
+    background-color: #dc3545;
+    /* red button */
+}
+
+
+.fee-card-header h4 {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 18px;
+    font-weight: 600;
+    color: #2c3e50;
+    text-transform: capitalize;
+    margin-bottom: 8px;
+}
+
+
+.fee-icon {
+    font-size: 28px;
+}
+
+.fee-status .status {
+    margin-top: 12px;
+    font-weight: bold;
+    font-size: 15px;
+    display: inline-block;
+    padding: 6px 12px;
+    border-radius: 20px;
+}
+
+.status.paid {
+    color: #2e7d32;
+    background-color: #c8e6c9;
+}
+
+.status.pending {
+    color: #c62828;
+    background-color: #ffcccc;
+}
+
+.no-data {
+    text-align: center;
+    color: #888;
+    margin-top: 40px;
+}

@@ -1,0 +1,79 @@
+body {
+  margin: 0;
+  padding: 0;
+}
+
+.navbar {
+    background: linear-gradient(90deg, #051123, #0f1634, #152334);
+    padding: 15px 30px;
+    color: white;
+    font-family: 'Segoe UI', sans-serif;
+    font-weight: 600;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+  }
+  
+  .navbar-title {
+    font-size: 24px;
+    letter-spacing: 1px;
+  }
+  
+  .menu-button {
+    display: none;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 24px;
+    cursor: pointer;
+  }
+  
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 15px;
+    width: 100%;
+  }
+  
+  .nav-links.open {
+    display: flex;
+  }
+  
+  .nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    padding: 6px 10px;
+    border-radius: 6px;
+    transition: color 0.3s;
+  }
+  
+  .nav-links a:hover {
+    color: #E6B800;
+  }
+  
+  /* Responsive Layout */
+  @media (min-width: 768px) {
+    .menu-button {
+      display: none;
+    }
+  
+    .nav-links {
+      display: flex !important;
+      flex-direction: row;
+      align-items: center;
+      justify-content: flex-end;
+      gap: 25px;
+      width: auto;
+      margin-top: 0;
+    }
+  }
+  
+  @media (max-width: 767px) {
+    .menu-button {
+      display: block;
+    }
+  }
